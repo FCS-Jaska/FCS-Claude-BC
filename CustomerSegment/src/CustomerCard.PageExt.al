@@ -8,6 +8,10 @@ pageextension 50100 "Customer Card Segment Ext" extends "Customer Card"
             {
                 ApplicationArea = All;
             }
+            field("Customer Remarks"; Rec."Customer Remarks")
+            {
+                ApplicationArea = All;
+            }
         }
     }
 }

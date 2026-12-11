@@ -8,6 +8,10 @@ pageextension 50101 "Customer List Segment Ext" extends "Customer List"
             {
                 ApplicationArea = All;
             }
+            field("Customer Remarks"; Rec."Customer Remarks")
+            {
+                ApplicationArea = All;
+            }
         }
     }
 }
