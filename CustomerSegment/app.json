@@ -1,0 +1,34 @@
+{
+  "id": "6785b258-5ca9-46ec-bb9e-a975b559cfdf",
+  "name": "Customer Segment",
+  "publisher": "Fieldconn Solutions",
+  "version": "1.0.0.0",
+  "brief": "Adds a Customer Segment field to customers.",
+  "description": "Sample per-tenant extension: adds a Customer Segment field to the Customer table and shows it on the Customer Card and Customer List.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "26.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.0",
+  "target": "Cloud",
+  "features": [
+    "NoImplicitWith",
+    "TranslationFile"
+  ]
+}
